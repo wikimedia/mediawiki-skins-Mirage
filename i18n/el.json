@@ -1,0 +1,23 @@
+{
+	"@metadata": {
+		"authors": [
+			"Jimkats"
+		]
+	},
+	"mirage-page-actions": "Ενέργειες σελίδας",
+	"mirage-jumptonavigation": "Μετάβαση στην πλοήγηση",
+	"mirage-jumptocontent": "Μετάβαση στο περιεχόμενο",
+	"mirage-action-addsection": "Προσθήκη θέματος",
+	"mirage-userpage": "Σελίδα {{GENDER:$1|χρήστη|χρήστριας}}",
+	"mirage-footer-places": "Μέρη",
+	"mirage-footer-feeds": "Ροές",
+	"mirage-footer-info": "Πληροφορίες σελίδας",
+	"mirage-talkpage": "Σελίδα συζήτησης",
+	"mirage-user-tools": "Εργαλεία χρήστη",
+	"mirage-no-new-messages": "Δεν έχετε νέα μηνύματα.",
+	"mirage-notifications": "Ειδοποιήσεις",
+	"mirage-page-tools": "Εργαλεία σελίδας",
+	"mirage-recent-changes-module": "Πρόσφατες αλλαγές",
+	"mirage-more": "Περισσότερα",
+	"mirage-more-recent-changes": "Δείτε περισσότερες αλλαγές"
+}
