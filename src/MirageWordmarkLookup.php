@@ -2,7 +2,7 @@
 
 namespace MediaWiki\Skins\Mirage;
 
-use File;
+use MediaWiki\FileRepo\File\File;
 use MediaWiki\Title\TitleFactory;
 use RepoGroup;
 use const NS_FILE;
