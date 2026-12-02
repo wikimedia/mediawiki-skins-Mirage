@@ -136,7 +136,7 @@ class SiteToolsBuilder {
 	 * @return array
 	 */
 	private function getPrintableVersionLink( OutputPage $out, Title $title ): array {
-		if ( $out->isPrintable() || ( !$out->isArticle() && !$title->isSpecialPage() ) ) {
+		if ( !$out->isArticle() && !$title->isSpecialPage() ) {
 			return [];
 		}
 
