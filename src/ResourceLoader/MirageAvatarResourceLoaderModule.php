@@ -14,14 +14,10 @@ class MirageAvatarResourceLoaderModule extends FileModule {
 
 	/**
 	 * @param array $options
-	 * @param string|null $localBasePath
-	 * @param string|null $remoteBasePath
 	 * @param AvatarLookup $avatarLookup
 	 */
 	public function __construct(
 		array $options,
-		?string $localBasePath,
-		?string $remoteBasePath,
 		AvatarLookup $avatarLookup
 	) {
 		if ( $avatarLookup instanceof NullAvatarLookup ) {
@@ -31,7 +27,7 @@ class MirageAvatarResourceLoaderModule extends FileModule {
 			);
 		}
 
-		parent::__construct( $options, $localBasePath, $remoteBasePath );
+		parent::__construct( $options );
 
 		$this->avatarLookup = $avatarLookup;
 	}

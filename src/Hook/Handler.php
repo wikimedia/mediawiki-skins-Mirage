@@ -325,12 +325,7 @@ class Handler implements
 			],
 			'origin' => ResourceLoaderModule::ORIGIN_CORE_INDIVIDUAL,
 			'factory' => function ( array $options ): MirageAvatarResourceLoaderModule {
-				return new MirageAvatarResourceLoaderModule(
-					$options,
-					null,
-					null,
-					$this->avatarLookup
-				);
+				return new MirageAvatarResourceLoaderModule( $options, $this->avatarLookup );
 			},
 			'localBasePath' => __DIR__ . '/../../resources',
 			'remoteExtPath' => 'Mirage/resources'

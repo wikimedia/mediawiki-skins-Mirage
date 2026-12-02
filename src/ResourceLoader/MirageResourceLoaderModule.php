@@ -49,11 +49,7 @@ CSS;
 			);
 
 			foreach ( $themeRegistry->getThemeStyleFiles() as $styleFile ) {
-				$styles['screen'][] = new FilePath(
-					$styleFile,
-					$this->localBasePath,
-					$this->remoteBasePath
-				);
+				$styles['screen'][] = new FilePath( $styleFile, $this->localBasePath );
 			}
 		}
 

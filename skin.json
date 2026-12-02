@@ -7,7 +7,7 @@
 	"license-name": "MIT",
 	"type": "skin",
 	"requires": {
-		"MediaWiki": ">= 1.46.0"
+		"MediaWiki": ">= 1.48.0"
 	},
 	"ValidSkinNames": {
 		"mirage": {
@@ -345,8 +345,7 @@
 		}
 	},
 	"ResourceFileModulePaths": {
-		"localBasePath": "resources",
-		"remoteSkinPath": "Mirage/resources"
+		"localBasePath": "resources"
 	},
 	"ResourceModuleSkinStyles": {
 		"mirage": {
