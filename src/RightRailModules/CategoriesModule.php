@@ -6,7 +6,7 @@ use MediaWiki\Html\Html;
 use MediaWiki\Linker\LinkRenderer;
 use MediaWiki\Skins\Mirage\SkinMirage;
 use MediaWiki\Title\TitleFactory;
-use MediaWiki\User\UserOptionsLookup;
+use MediaWiki\User\Options\UserOptionsLookup;
 
 class CategoriesModule extends RightRailModule {
 	private LinkRenderer $linkRenderer;

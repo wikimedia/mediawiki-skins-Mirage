@@ -13,7 +13,7 @@ use MediaWiki\Skins\Mirage\RightRailModules\RecentChangesModule;
 use MediaWiki\Skins\Mirage\RightRailModules\RightRailModule;
 use MediaWiki\Skins\Mirage\RightRailModules\TableOfContentsModule;
 use MediaWiki\Skins\Mirage\RightRailModules\UserToolsModule;
-use MediaWiki\User\UserOptionsLookup;
+use MediaWiki\User\Options\UserOptionsLookup;
 use Wikimedia\ObjectFactory\ObjectFactory;
 use function array_diff_key;
 use function array_flip;
