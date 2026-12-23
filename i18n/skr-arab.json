@@ -1,0 +1,40 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"mirage-skin-desc": "Mirage ہک جواب ݙیوݨ آلی سکن ہے جیہڑی کھٻے پاسے ریل نال مواد ݙکھاوݨ تے توجہ ݙیندی ہے",
+	"mirage-community-messages-header": "برادری پیغام",
+	"mirage-interface-messages-module-edit-this-message": "ایہ پیغام ترمیم کرو",
+	"mirage-page-actions": "صفحہ عمل",
+	"mirage-jumptonavigation": "نیویگیشن تے ونڄو",
+	"mirage-jumptocontent": "مواد تے ونڄو",
+	"mirage-action-addsection": "موضوع شامل کرو",
+	"mirage-userpage": "{{GENDER:$1|ورتن آلا}} صفحہ",
+	"mirage-footer-places": "جاہیں",
+	"mirage-footer-feeds": "فیڈاں",
+	"mirage-footer-info": "صفحہ معلومات",
+	"mirage-expand-submenu": "ذیلی مینو دے اندراج وکھاوو",
+	"mirage-talkpage": "ڳالھ مہاڑ صفحہ",
+	"mirage-user-tools": "ورتن آلا اوزار",
+	"mirage-no-new-messages": "تہاݙے کول کوئی نواں پیغام کائنی۔",
+	"mirage-notifications": "اطلاعاں",
+	"mirage-page-tools": "صفحہ اوزار",
+	"mirage-hidden-categories": "لکیاں ونڈاں",
+	"mirage-recent-changes-module": "حالیہ تبدیلیاں",
+	"mirage-more": "ودھ",
+	"mirage-more-recent-changes": "ودھ تبدیلیاں ݙیکھو",
+	"mirage-toggle-right-rail": "سڄی پٹی چالو یا بند کرو",
+	"prefs-mirage-max-width-label": "میراج مواد دی چوڑائی:",
+	"prefs-mirage-max-width": "ہمیشاں صفحے دی ودھ توں ودھ چوڑائی لاگو کرو",
+	"prefs-mirage-partial-max-width": "صرف مضموناں تے صفحے دی ودھ توں ودھ چوڑائی لاگو کرو",
+	"prefs-mirage-no-max-width": "صفحے دی ودھ توں ودھ چوڑائی لاگو نہ کرو",
+	"prefs-mirage-show-right-rail": "سڄی پٹی وکھاوو",
+	"prefs-mirage-toc": "مواد دی فہرست دی جاہ:",
+	"prefs-mirage-toc-legacy": "مضمون دے متن وچ مواد دی فہرست وکھاوو",
+	"prefs-mirage-toc-hybrid": "مضمون دے متن وچ تے سڄی پٹی دے ماڈیول دے طور تے مواد دی فہرست وکھاوو",
+	"prefs-mirage-toc-right-rail-only": "سڄی پٹی دے ماڈیول دے طور تے مواد دی فہرست وکھاوو",
+	"mirage-toggle-toc": "مواد دی لسٹ کھولو/بند کرو",
+	"mirage-wordmark-file-warning": "ایہ فائل ہݨ Mirage سکن کیتے لفظ نشان دے طور تے ورتی ویندی پئی ہے۔"
+}
