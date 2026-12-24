@@ -5,5 +5,7 @@
 			"LordProfo"
 		]
 	},
-	"mirage-user-tools": "ابزارهای کاربر"
+	"mirage-user-tools": "ابزارهای کاربر",
+	"prefs-mirage-max-width": "همیشه بیشینهٔ پهنای صفحه را اعمال کن",
+	"prefs-mirage-no-max-width": "غیرفعال کردن بیشینهٔ پهنای صفحه"
 }
